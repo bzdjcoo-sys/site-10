@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Btbite | Gaming Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:black;
+    color:white;
+    overflow-x:hidden;
+}
+header{
+    padding:25px;
+    text-align:center;
+    border-bottom:3px solid red;
+}
+.logo{
+    font-family:'Orbitron', sans-serif;
+    font-size:55px;
+    color:red;
+    animation: glow 1.5s infinite alternate;
+}
+@keyframes glow{
+    from{ text-shadow:0 0 10px red; }
+    to{ text-shadow:0 0 30px orange; }
+}
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-size:18px;
+}
+nav a:hover{color:red;}
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+.hero h1{
+    color:red;
+    font-size:40px;
+}
+section{
+    padding:60px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+.game-box{
+    background:#0e0e0e;
+    border:2px solid red;
+    border-radius:20px;
+    padding:30px;
+    margin-bottom:60px;
+}
+.game-title{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:25px;
+}
+.game-title img{
+    width:70px;
+    animation: float 3s infinite;
+}
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+.game-title h2{
+    color:red;
+    font-size:28px;
+}
+.items{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+.item{
+    background:black;
+    border:1px solid red;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    transition:0.3s;
+}
+.item:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px red;
+}
+.item h3{
+    color:red;
+    margin-bottom:10px;
+}
+.btn{
+    margin-top:10px;
+    padding:12px;
+    width:100%;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+.btn:hover{background:darkred;}
+footer{
+    border-top:3px solid red;
+    text-align:center;
+    padding:25px;
+}
+footer a{
+    color:red;
+    margin:10px;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+<header>
+    <div class="logo">🔥 Btbite 🔥</div>
+    <nav>
+        <a href="#robux">Robux</a>
+        <a href="#freefire">Free Fire</a>
+        <a href="#valorant">Valorant</a>
+        <a href="#pes">PES</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>THE BEST IN THE WORLD 🌍🔥</h1>
+</div>
+
+<!-- ROBUX -->
+<section id="robux">
+<div class="game-box">
+<div class="game-title">
+<img src="assets/roblox.png">
+<h2>ROBLOX – ROBUX</h2>
+</div>
+<div class="items">
+<div class="item"><h3>100 Robux</h3><button class="btn" onclick="order('100 Robux')">Order</button></div>
+<div class="item"><h3>400 Robux</h3><button class="btn" onclick="order('400 Robux')">Order</button></div>
+<div class="item"><h3>800 Robux</h3><button class="btn" onclick="order('800 Robux')">Order</button></div>
+</div>
+</div>
+</section>
+
+<!-- FREE FIRE -->
+<section id="freefire">
+<div class="game-box">
+<div class="game-title">
+<img src="assets/freefire.png">
+<h2>FREE FIRE – DIAMONDS</h2>
+</div>
+<div class="items">
+<div class="item"><h3>100 💎</h3><button class="btn" onclick="order('100 Free Fire Diamonds')">Order</button></div>
+<div class="item"><h3>500 💎</h3><button class="btn" onclick="order('500 Free Fire Diamonds')">Order</button></div>
+<div class="item"><h3>1000 💎</h3><button class="btn" onclick="order('1000 Free Fire Diamonds')">Order</button></div>
+<div class="item"><h3>2000 💎</h3><button class="btn" onclick="order('2000 Free Fire Diamonds')">Order</button></div>
+</div>
+</div>
+</section>
+
+<!-- VALORANT -->
+<section id="valorant">
+<div class="game-box">
+<div class="game-title">
+<img src="assets/valorant.png">
+<h2>VALORANT – VP</h2>
+</div>
+<div class="items">
+<div class="item"><h3>475 VP</h3><button class="btn" onclick="order('475 VP Valorant')">Order</button></div>
+<div class="item"><h3>1000 VP</h3><button class="btn" onclick="order('1000 VP Valorant')">Order</button></div>
+</div>
+</div>
+</section>
+
+<!-- PES -->
+<section id="pes">
+<div class="game-box">
+<div class="game-title">
+<img src="assets/pes.png">
+<h2>PES – COINS</h2>
+</div>
+<div class="items">
+<div class="item"><h3>100 Coins</h3><button class="btn" onclick="order('100 PES Coins')">Order</button></div>
+<div class="item"><h3>550 Coins</h3><button class="btn" onclick="order('550 PES Coins')">Order</button></div>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2025 - Btbite</p>
+<a href="https://www.instagram.com/__n4g2?igsh=MXJnbjVnYnlpdG81Nw==">Instagram</a>
+<a href="https://wa.me/212612950568">WhatsApp</a>
+<a href="https://discord.com/users/27w8">Discord</a>
+</footer>
+
+<script>
+function order(type){
+window.open("https://wa.me/212612950568?text=Order "+type,"_blank");
+}
+</script>
+</body>
+</html>
